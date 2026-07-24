@@ -6,6 +6,26 @@ Welcome to my GitHub profile!
 
 I am transitioning into the IT industry with a strong background in banking, customer support, troubleshooting, and analytical problem-solving.
 
+# ⚠️ Disclaimer & Educational Purpose
+
+This IT Troubleshooting project has been created **for self-learning, practice, and educational purposes only**.
+
+The troubleshooting methods, commands, and solutions shared here are based on my personal learning journey and practical understanding of IT Support concepts. They are intended to help learners understand common troubleshooting approaches and should not be considered as official technical documentation.
+
+⚠️ **Important:**
+
+- Always perform your own research before applying any troubleshooting steps.
+- Do not blindly copy or execute commands without understanding their purpose.
+- Always follow your organisation's IT policies, security procedures, and change management processes.
+- Some troubleshooting steps may require administrator permissions and should only be performed in appropriate environments.
+- Results may vary depending on hardware, software versions, network configurations, and organisational settings.
+
+If you notice any corrections, improvements, or additional recommendations, please feel free to contact me:
+
+📧 **Email:** sudeep390@gmail.com
+
+Thank you for helping improve this learning resource. 🚀
+
 Currently building hands-on skills in:
 
 🖥 Windows Administration  
