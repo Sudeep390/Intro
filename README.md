@@ -53,6 +53,10 @@ A practical collection of real-world IT troubleshooting scenarios:
 ✅ Microsoft 365 issues  
 ✅ PowerShell automation
 
+Explore the complete project here:
+
+👉 [IT Troubleshooting Techniques] (https://github.com/Sudeep390/IT_Troubleshooting_Techniques)
+
 ---
 
 # 📚 Learning Journey
