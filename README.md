@@ -4,7 +4,9 @@
 
 Welcome to my GitHub profile!
 
-I am transitioning into the IT industry with a strong background in banking, customer support, troubleshooting, and analytical problem-solving.
+I am transitioning into the IT industry, bringing a strong foundation from retail banking, customer support, troubleshooting, and analytical problem-solving.
+
+My key strengths are analysing complex issues, developing practical solutions, executing tasks efficiently, and delivering results within agreed timelines. I have experience working in fast-paced environments where accuracy, attention to detail, customer satisfaction, and effective problem resolution are essential.
 
 # ⚠️ Disclaimer & Educational Purpose
 
