@@ -32,11 +32,10 @@ Currently building hands-on skills in:
 
 🖥 Windows Administration  
 🌐 Networking  
-🔐 Cyber Security Fundamentals  
+🔐 Security Fundamentals  
 ☁️ Microsoft 365  
 ⚡ PowerShell  
 🗄 Active Directory  
-☁️ Azure Fundamentals  
 
 ---
 
