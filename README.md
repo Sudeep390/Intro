@@ -55,7 +55,7 @@ A practical collection of real-world IT troubleshooting scenarios:
 
 Explore the complete project here:
 
-👉 [IT Troubleshooting Techniques] (https://github.com/Sudeep390/IT_Troubleshooting_Techniques)
+👉 [IT Troubleshooting Techniques] (https://github.com/Sudeep390/IT_Support_Knowledge_Based)
 
 ---
 
