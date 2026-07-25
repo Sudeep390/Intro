@@ -41,7 +41,7 @@ Currently building hands-on skills in:
 
 # 🛠 Current Projects
 
-## IT Support Troubleshooting Knowledge Base
+## IT Support Knowledge Base
 
 A practical collection of real-world IT troubleshooting scenarios:
 
@@ -55,7 +55,7 @@ A practical collection of real-world IT troubleshooting scenarios:
 
 Explore the complete project here:
 
-👉 [IT Troubleshooting Techniques] (https://github.com/Sudeep390/IT_Support_Knowledge_Based)
+👉 [IT Support Knowledge Based] (https://github.com/Sudeep390/IT_Support_Knowledge_Based)
 
 ---
 
